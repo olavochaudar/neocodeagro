@@ -1,0 +1,77 @@
+@import 'tailwindcss';
+
+@layer base {
+  body {
+    @apply antialiased text-slate-900 bg-gray-50;
+    /* Importante para fontes modernas */
+    font-family:
+      'Inter',
+      -apple-system,
+      BlinkMacSystemFont,
+      sans-serif;
+  }
+}
+
+/* Estilização da Scrollbar para combinar com o tema Agro */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1b5e20;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #154718;
+}
+
+/* Custom Scrollbar interna do carrinho */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 5px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #e2e8f0;
+}
+
+/* Prevenir scroll quando menu mobile estiver aberto */
+.no-scroll {
+  overflow: hidden;
+}
+
+/* Animações Úteis */
+.animate-in {
+  animation-duration: 300ms;
+  animation-fill-mode: both;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes zoom-in {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.fade-in {
+  animation-name: fade-in;
+}
+.zoom-in {
+  animation-name: zoom-in;
+}
